@@ -1,0 +1,18 @@
+Package: acsle-ttylog
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: admin
+Maintainer: Rthvik <rithvik.ravilla@gmail.com>
+Installed-Size: 99
+Depends: bash, strace, perl, python3, openssh-server, sudo, procps
+Filename: pool/main/acsle-ttylog_0.1.0_all.deb
+Size: 30274
+MD5sum: 11a58d1f90b71aa2607fd0f54156bfa9
+SHA1: d889a263e723ef8b5f04e6b4be4efc42cb216f77
+SHA256: 8cdbe78b83d0ef9f1deeee5b9b786ef788e270fb00b292baf6de5a19c68b5229
+SHA512: 7baedc49213bb83265de4a9e911fe133c4c900e6363d85bd7ea71e7e25d039f3d8a2f72b094db2f8812e24610ea8cbef90d22072e84fa57573f3c1348a19b9bd
+Homepage: https://github.com/STEELISI/ACSLE
+Description: Records SSH terminal sessions with strace (ttylog) and turns them into
+ per-command CSVs. Includes the `acsle` CLI to browse, search and export them.
+

@@ -1,0 +1,7 @@
+[acsle]
+name=ACSLE
+baseurl=https://rithvikr1218.github.io/ACSLE/rpm
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://rithvikr1218.github.io/ACSLE/acsle.asc
